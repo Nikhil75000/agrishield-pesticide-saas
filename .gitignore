@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment & Secrets (NEVER commit!)
+.env
+.env.local
+server/.env
+client/.env
+server/data/.secret.key
+server/data/oidc-rsa-keys.json
+server/data/store.json
+server/data/
+server/uploads/
+
+# Build outputs
+client/dist/
+dist/
+build/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

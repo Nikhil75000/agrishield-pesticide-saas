@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 transition-colors duration-200 dark:bg-slate-950 dark:text-slate-100;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  /* Crisp dark-mode surface, border & form control harmonization */
+  html.dark .bg-white {
+    background-color: #0f172a;
+  }
+  html.dark .bg-slate-50 {
+    background-color: #020617;
+  }
+  html.dark .bg-slate-50\/70,
+  html.dark .bg-slate-100 {
+    background-color: #1e293b;
+  }
+  html.dark .border-slate-200,
+  html.dark .border-slate-100,
+  html.dark .border-slate-300 {
+    border-color: #1e293b;
+  }
+  html.dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1e293b;
+  }
+  html.dark .text-slate-900,
+  html.dark .text-slate-800 {
+    color: #f1f5f9;
+  }
+  html.dark .text-slate-700,
+  html.dark .text-slate-600 {
+    color: #cbd5e1;
+  }
+  html.dark .text-slate-500 {
+    color: #94a3b8;
+  }
+  html.dark input,
+  html.dark select,
+  html.dark textarea {
+    background-color: #020617;
+    color: #f1f5f9;
+    border-color: #334155;
+  }
+  html.dark input::placeholder,
+  html.dark textarea::placeholder {
+    color: #64748b;
+  }
+  html.dark .bg-emerald-50,
+  html.dark .bg-emerald-50\/50,
+  html.dark .bg-emerald-50\/70 {
+    background-color: rgba(6, 78, 59, 0.32);
+  }
+  html.dark .border-emerald-200,
+  html.dark .border-emerald-100,
+  html.dark .border-emerald-300 {
+    border-color: rgba(16, 185, 129, 0.35);
+  }
+  html.dark .text-emerald-950,
+  html.dark .text-emerald-900,
+  html.dark .text-emerald-800,
+  html.dark .text-emerald-700 {
+    color: #6ee7b7;
+  }
+  html.dark .bg-amber-50,
+  html.dark .bg-amber-50\/70 {
+    background-color: rgba(120, 53, 15, 0.3);
+  }
+  html.dark .border-amber-200 {
+    border-color: rgba(245, 158, 11, 0.35);
+  }
+  html.dark .text-amber-900,
+  html.dark .text-amber-800,
+  html.dark .text-amber-700 {
+    color: #fcd34d;
+  }
+  html.dark .bg-rose-50,
+  html.dark .bg-rose-50\/60,
+  html.dark .bg-rose-50\/70 {
+    background-color: rgba(136, 19, 55, 0.3);
+  }
+  html.dark .border-rose-200 {
+    border-color: rgba(244, 63, 94, 0.35);
+  }
+  html.dark .text-rose-900,
+  html.dark .text-rose-800,
+  html.dark .text-rose-700 {
+    color: #fda4af;
+  }
+  html.dark .bg-blue-50\/70 {
+    background-color: rgba(30, 58, 138, 0.3);
+  }
+  html.dark .border-blue-200 {
+    border-color: rgba(59, 130, 246, 0.35);
+  }
+  html.dark .text-blue-900,
+  html.dark .text-blue-800 {
+    color: #93c5fd;
+  }
+  html.dark .bg-purple-50\/70 {
+    background-color: rgba(88, 28, 135, 0.3);
+  }
+  html.dark .border-purple-200 {
+    border-color: rgba(168, 85, 247, 0.35);
+  }
+  html.dark .text-purple-900,
+  html.dark .text-purple-800 {
+    color: #d8b4fe;
+  }
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+}
+
+/* Print styles for A4 & 80mm thermal GST invoice */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #invoice-print-area,
+  #invoice-print-area * {
+    visibility: visible;
+    color: #000 !important;
+    background: #fff !important;
+  }
+  #invoice-print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+  }
+}

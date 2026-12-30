@@ -1,0 +1,13 @@
+{
+  "name": "agrishield-pesticide-saas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MERN SaaS Platform for Pesticide & Agrochemical Shops with AI Automation, OCR GST Billing, FEFO Inventory, Compliance & Realtime Chatbot",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "seed": "npm --prefix server run seed"
+  }
+}
